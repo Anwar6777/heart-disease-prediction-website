@@ -174,7 +174,7 @@ pip install -r requirements.txt
 Run the application
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 ---
@@ -195,9 +195,12 @@ Add screenshots of:
 
 * Home Page
 * Input Form
-* Prediction Result
-* Prediction Confidence
+<img width="1915" height="972" alt="image" src="https://github.com/user-attachments/assets/77b5ab9f-ab1f-4ede-93fb-29b432b97f83" />
 * Patient Summary
+* Prediction Result
+<img width="1919" height="951" alt="image" src="https://github.com/user-attachments/assets/2468dd74-a510-44d3-baf2-be5bdb1ed2f5" />
+* Prediction Confidence
+<img width="1919" height="850" alt="image" src="https://github.com/user-attachments/assets/3015ffbd-d7ef-43c7-a09f-fb3125832c81" />
 
 ---
 
