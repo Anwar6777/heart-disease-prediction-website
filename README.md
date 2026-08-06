@@ -156,7 +156,7 @@ Heart-Disease-Prediction/
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Heart-Disease-Prediction.git
+git clone https://github.com/Anwar6777/Heart-Disease-Prediction.git
 ```
 
 Move into the project folder
